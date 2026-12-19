@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import { ChevronDown, Menu } from 'lucide-react';
 import Logo from '@/components/icons/Logo';
 import LanguageSwitcher from '../LanguageSwitcher';
+import AvisoCierre from '../AvisoCierre';
 import { useLanguage } from '@/context/LanguageContext';
 import { WhatsappIcon } from '@/components/icons/WhatsappIcon';
 import { STRIPE_PAYMENT_URL, whatsappLink } from '@/lib/contact';
@@ -63,6 +64,7 @@ export default function Header({ hasWorks = false }: { hasWorks?: boolean }) {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border bg-white shadow-[0_2px_12px_-6px_rgba(19,41,75,0.18)]">
+      <AvisoCierre />
       <div className="container mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 md:px-6 lg:h-[4.75rem]">
         <div className="flex items-center gap-5">
           <a href={isHome ? '#' : '/'} aria-label="Arreglos Express Madrid">
